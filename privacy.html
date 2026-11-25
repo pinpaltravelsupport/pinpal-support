@@ -115,14 +115,14 @@
             <h2>2. Information We Do Not Collect</h2>
             <p><strong>Personal Photos &amp; Travel Scrapbook Memories:</strong> When you add photos or travel memories to a state album or trip itinerary, they are compressed and stored locally on your device using client-side IndexedDB storage. Your personal photo files are never uploaded to external servers, analyzed by AI vision models, or shared with third parties.</p>
             <p><strong>Zero Biometric Information Collection (BIPA Compliance):</strong> Pinpal does not collect, capture, store, or process biometric identifiers or biometric information (as defined under the Illinois Biometric Information Privacy Act, 740 ILCS 14/, the Texas Capture or Use of Biometric Identifier Act, or similar state laws), nor does it extract facial geometry. We perform zero automated facial recognition or facial landmark detection on your travel photos.</p>
-            <p><strong>Zero GPS Tracking:</strong> Pinpal does not request, access, or track your device's real-time GPS location. All visited states, cities, national parks, and landmarks are recorded exclusively by manual user selection. We collect zero background or real-time location telemetry.</p>
+            <p><strong>Zero GPS Tracking &amp; 100% On-Device Photo EXIF Suggestions:</strong> Pinpal does not request, access, or track your device's real-time or background GPS location. When you voluntarily select a photo to attach to your scrapbook, Pinpal may inspect the photo's embedded EXIF capture date and GPS tags strictly in local memory on your device (before compression strips EXIF metadata) to offer optional 1-tap date and nearby U.S. landmark suggestions using bundled offline coordinates. Photo metadata never leaves your device, requires zero iOS location permissions, and is never transmitted to any server.</p>
             <p><strong>Aviation &amp; Road Trip Data:</strong> Flights and road trip itineraries entered into your personal logbook are stored strictly on your device to calculate miles and render schematic map paths.</p>
             <p><strong>100% On-Device Local Notifications:</strong> Optional upcoming trip reminders and "On This Day" memory throwbacks are scheduled exclusively on your device using Apple's local notification framework (<code>UNUserNotificationCenter</code>). Pinpal operates zero remote push notification servers, does not collect Apple Push Notification service (APNs) device tokens, and never transmits your trip dates or notification schedules off your device.</p>
         </section>
 
         <section class="card">
-            <h2>3. On-Device Storage &amp; Portable JSON Backups</h2>
-            <p>On iOS, Pinpal operates completely offline on your device and does not transmit your travel data to external servers. To back up or transfer your complete travel history and photo library between devices, you can export a portable JSON backup file anytime using the built-in <strong>Export Data</strong> tool and save it to iCloud Drive, Files, or AirDrop.</p>
+            <h2>3. On-Device Storage &amp; Portable Backups (.pinpal.zip / .json)</h2>
+            <p>On iOS, Pinpal operates completely offline on your device and does not transmit your travel data to external servers. To back up or transfer your complete travel history and full-resolution photo library between devices, you can export a portable <code>.pinpal.zip</code> archive (or a fast metadata-only <code>.json</code> file) anytime using the built-in <strong>Export Backup</strong> tool and save it to iCloud Drive, Files, or AirDrop.</p>
         </section>
 
         <section class="card">
@@ -135,7 +135,7 @@
             <p>You have full sovereignty over your travel data at all times:</p>
             <ul>
                 <li><strong>Deletion:</strong> You can delete individual photos, flights, trips, or state records directly in the app. Tapping <strong>Reset All Progress &amp; Data</strong> permanently erases all local records immediately, or you may uninstall the app to remove all local app storage.</li>
-                <li><strong>Data Portability:</strong> You can export your complete travel history and photo library into an unencrypted, portable JSON file at any time using the <strong>Export Data</strong> tool in the Data Backup modal.</li>
+                <li><strong>Data Portability:</strong> You can export your complete travel history and photo library into an unencrypted, portable <code>.pinpal.zip</code> or <code>.json</code> backup at any time using the <strong>Export Backup</strong> tool in the Data Backup modal.</li>
             </ul>
         </section>
 
