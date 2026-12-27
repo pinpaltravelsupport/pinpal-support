@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinpaltravelsupport.github.io/pinpal-support/sitemap.xml

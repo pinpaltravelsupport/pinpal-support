@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Pinpal: US Travel Map &amp; 64 National Parks Tracker (iOS)</title>
+  <meta name="description" content="Track all 50 U.S. states, D.C., 5 territories &amp; 64 National Parks with your own trip photos. 100% offline iPhone &amp; iPad travel scrapbook — zero accounts or ads." />
+  <link rel="canonical" href="https://pinpaltravelsupport.github.io/pinpal-support/" />
+  <meta name="apple-itunes-app" content="app-id=6831327109" />
+  <meta name="theme-color" content="#070b16" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Pinpal: US Travel Map &amp; 64 National Parks Tracker" />
+  <meta property="og:description" content="Track all 50 U.S. states, D.C., 5 territories &amp; 64 National Parks with your own trip photos. 100% offline on iPhone &amp; iPad — zero accounts or ads." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pinpaltravelsupport.github.io/pinpal-support/" />
+  <meta property="og:site_name" content="Pinpal" />
+  <meta property="og:image" content="https://pinpaltravelsupport.github.io/pinpal-support/assets/map_preview.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pinpal: US Travel Map &amp; 64 National Parks Tracker" />
+  <meta name="twitter:description" content="Turn your American travels into a living photo map, 64 National Parks journal &amp; trophy room. 100% offline on iOS with zero accounts or ads." />
+  <meta name="twitter:image" content="https://pinpaltravelsupport.github.io/pinpal-support/assets/map_preview.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+
+  <!-- Structured Data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pinpal: US Travel Map & Parks",
+    "alternateName": "Pinpal: US Travel Scrapbook",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "TravelApplication",
+    "url": "https://pinpaltravelsupport.github.io/pinpal-support/",
+    "downloadUrl": "https://apps.apple.com/app/id6831327109",
+    "installUrl": "https://apps.apple.com/app/id6831327109",
+    "image": "https://pinpaltravelsupport.github.io/pinpal-support/assets/map_preview.jpg",
+    "screenshot": [
+      "https://pinpaltravelsupport.github.io/pinpal-support/assets/screen_photo_map.jpg",
+      "https://pinpaltravelsupport.github.io/pinpal-support/assets/screen_parks_journal.jpg",
+      "https://pinpaltravelsupport.github.io/pinpal-support/assets/screen_share_studio.jpg"
+    ],
+    "description": "Offline-first U.S. travel map, photo scrapbook, and 64 National Parks stamp journal for iPhone and iPad. Track all 50 states, D.C., 5 U.S. territories, flights, road trips, and memories privately on-device with zero accounts or ads.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free Tier",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Explorer Pass Lifetime (Optional One-Time Purchase)",
+        "price": "14.99",
+        "priceCurrency": "USD"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "ratingCount": "8",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Pinpal free to use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pinpal is free to download and use with no account required. Tracking all 50 states, D.C., 5 territories, 50 state capitals, unlimited cities, and all 64 National Park stamps is free. If you want unlimited photo vaults, all 64 National Park journals, unlimited flights and road trips, 50 Wonders, 50 Peaks, 4K Clean Maps, and every Share Studio Print Edition, you can unlock them anytime with the optional Explorer Pass Lifetime ($14.99 one-time purchase)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Pinpal different from Been, Scratch Map, or Polarsteps?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unlike general world map trackers or cloud-based social travel apps, Pinpal is built specifically for U.S. travel and National Parks. You can crop your own trip photos directly inside each state border, ink dated stamps for all 64 U.S. National Parks, log domestic flight arcs and road trips, and generate 4K print-ready recap cards — all 100% offline with zero accounts, cloud uploads, or ads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are all 64 U.S. National Parks free to check off and stamp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can check off and ink dated vintage passport stamps for all 64 U.S. National Parks (including Chiricahua) completely free. The free tier also includes 1 Entrance Sign photo and a full multi-year journal on up to 3 parks. Explorer Pass Lifetime unlocks unlimited Entrance Sign and trail photos plus journals across all 64 parks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Pinpal work offline and keep my photos private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pinpal is 100% local-first and offline-capable. There are no accounts, cloud servers, ads, or third-party tracking SDKs, and the app carries Apple's Data Not Collected privacy label. All travel logs, stamps, and trip photos stay strictly on your iPhone or iPad, and photo date and location suggestions run locally on-device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I make a photo map of the U.S. states I have visited?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Switch the map to Photo Map mode to place your favorite travel photo inside each U.S. state border with drag and pinch-to-zoom cropping. Pinpal also covers Washington D.C. and 5 U.S. territories (Puerto Rico, U.S. Virgin Islands, Guam, Northern Mariana Islands, and American Samoa), with optional 2-letter state labels and clean 1:1, 4:5, and 9:16 exports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I back up my travel map or move it to a new iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open Backup & Settings inside Pinpal to export a local backup archive directly through the iOS Files app (including full-resolution photos if you choose). You can save it to iCloud Drive, AirDrop it, or store it on a computer, then import that file on your new iPhone or iPad with no Pinpal account required."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-top: #070b16;
+      --bg-bottom: #0d1526;
+      --card: rgba(15, 24, 42, 0.88);
+      --card-solid: #0f182a;
+      --card-soft: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.1);
+      --border-strong: rgba(0, 229, 160, 0.35);
+      --accent: #00e5a0;
+      --accent-dark: #07101f;
+      --accent-soft: rgba(0, 229, 160, 0.14);
+      --gold: #fbbf24;
+      --gold-soft: rgba(251, 191, 36, 0.12);
+      --text: #f8fafc;
+      --text-body: #cbd5e1;
+      --muted: #94a3b8;
+      --max-w: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 45% at 50% 0%, rgba(0, 229, 160, 0.16) 0%, rgba(7, 11, 22, 0) 68%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 45%, #070b16 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 11, 22, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 66px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 750;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid rgba(0, 229, 160, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+    .nav-cta:hover { filter: brightness(1.06); }
+    .nav-cta:active { transform: scale(0.98); }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 15px 24px;
+      border-radius: 14px;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-size: 16px;
+      font-weight: 750;
+      text-decoration: none;
+      box-shadow: 0 12px 30px rgba(0, 229, 160, 0.28);
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 22px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      font-size: 15.5px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 36px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      color: #fde68a;
+      font-size: 13px;
+      font-weight: 650;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(32px, 4.4vw, 50px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    h1 span { color: var(--accent); }
+    .hero-lead {
+      font-size: 17.5px;
+      color: var(--text-body);
+      line-height: 1.62;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .hero-subnote {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .hero-visual {
+      background: var(--card);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      border-radius: 24px;
+      padding: 12px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+    }
+    .hero-visual img {
+      border-radius: 16px;
+      width: 100%;
+    }
+    .hero-visual-cap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 6px 2px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .hero-visual-cap strong { color: #e2e8f0; font-weight: 600; }
+
+    /* Trust Strip */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 26px 0 64px;
+    }
+    .trust-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .trust-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Section chrome */
+    section.block {
+      padding: 52px 0;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 34px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin-bottom: 12px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* Screenshots */
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .screen-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 12px 12px 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .screen-card img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .screen-card figcaption {
+      margin-top: 12px;
+      padding: 0 4px;
+      text-align: center;
+    }
+    .screen-card strong {
+      display: block;
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+    .screen-card span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .feat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .feat-card:hover {
+      border-color: rgba(0, 229, 160, 0.32);
+      transform: translateY(-2px);
+    }
+    .feat-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(0, 229, 160, 0.25);
+      font-size: 19px;
+      margin-bottom: 14px;
+    }
+    .feat-card h3 {
+      font-size: 17px;
+      font-weight: 720;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .feat-card p {
+      font-size: 14.5px;
+      color: var(--text-body);
+      line-height: 1.58;
+    }
+    .feat-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .feat-link:hover { text-decoration: underline; }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+    }
+    .price-card.featured {
+      border-color: rgba(251, 191, 36, 0.45);
+      background:
+        radial-gradient(circle at top right, rgba(251, 191, 36, 0.1), transparent 55%),
+        var(--card);
+    }
+    .price-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .price-card.featured .price-tag {
+      background: var(--gold-soft);
+      color: #fde68a;
+    }
+    .price-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .price-amount {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .price-amount small {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+    .price-desc {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .price-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14.5px;
+      color: #e2e8f0;
+    }
+    .price-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.45;
+    }
+    .price-list li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .price-card.featured .price-list li::before {
+      color: var(--gold);
+    }
+
+    /* FAQ */
+    .faq-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+    details.faq-item[open] {
+      border-color: rgba(0, 229, 160, 0.32);
+    }
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 20px;
+      font-size: 16px;
+      font-weight: 680;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--accent);
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    details.faq-item[open] summary::after {
+      transform: rotate(45deg);
+    }
+    .faq-body {
+      padding: 0 20px 18px;
+      font-size: 14.8px;
+      color: var(--text-body);
+      line-height: 1.65;
+    }
+
+    /* Bottom CTA */
+    .cta-band {
+      margin: 34px 0 20px;
+      padding: 44px 28px;
+      border-radius: 26px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(0, 229, 160, 0.2), rgba(15, 24, 42, 0.92) 70%);
+      border: 1px solid rgba(0, 229, 160, 0.28);
+    }
+    .cta-band h2 { margin-bottom: 10px; }
+    .cta-band p {
+      color: var(--text-body);
+      max-width: 560px;
+      margin: 0 auto 24px;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 42px;
+      margin-top: 28px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-links a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .footer-links a:hover { color: var(--text); }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .trust-strip { grid-template-columns: repeat(2, 1fr); }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 680px) {
+      .hero { padding: 34px 0 22px; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions a { width: 100%; }
+      .trust-strip { grid-template-columns: 1fr; margin: 20px 0 38px; }
+      .screens-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; }
+      .features-grid { grid-template-columns: 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; }
+      section.block { padding: 36px 0; }
+      .cta-band { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Pinpal Home">
+        <img src="assets/icon.png" alt="Pinpal app icon" width="34" height="34" />
+        <span>Pinpal</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="national-parks-checklist.html">64 Parks Checklist</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6831327109?pt=129750831&amp;ct=web_seo_home&amp;mt=8">
+        Download on iOS
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="rating-pill">★★★★★ 5.0 on the App Store &bull; 100% Offline iOS</div>
+          <h1>Track Every U.S. State &amp; All 64 National Parks — <span>With Your Own Photos</span></h1>
+          <p class="hero-lead">
+            Pinpal is the private, offline-first travel scrapbook for iPhone and iPad. Map all 50 states, Washington D.C., and 5 U.S. territories, stamp all 64 National Parks (including Chiricahua), log domestic flights, and build 2026 &amp; 2027 Year in Travel recap cards right on your device.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6831327109?pt=129750831&amp;ct=web_seo_home&amp;mt=8">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.1.14-1.15 1.85-.01.03-.01.06-.01.09 1.08.08 2.2-.55 2.98-1.32z"/>
+              </svg>
+              Download on the App Store
+            </a>
+            <a class="btn-secondary" href="national-parks-checklist.html">
+              Free 64 Parks Checklist →
+            </a>
+          </div>
+          <p class="hero-subnote">iPhone &amp; iPad &bull; Free to start &bull; Optional Explorer Pass upgrade</p>
+        </div>
+
+        <figure class="hero-visual">
+          <img src="assets/map_preview.jpg" alt="Pinpal U.S. photo map filled with trip photos inside state borders and domestic flight radar arcs" width="1200" height="750" loading="eager" />
+          <figcaption class="hero-visual-cap">
+            <strong>Photo Map + Flight Radar</strong>
+            <span>100% on-device &bull; No cloud account</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="trust-strip" role="list" aria-label="Privacy and pricing highlights">
+          <div class="trust-pill" role="listitem"><span class="trust-icon">✓</span>100% Offline &amp; On-Device</div>
+          <div class="trust-pill" role="listitem"><span class="trust-icon">✓</span>All 64 Park Stamps Free</div>
+          <div class="trust-pill" role="listitem"><span class="trust-icon">✓</span>Zero Accounts or Ads</div>
+          <div class="trust-pill" role="listitem"><span class="trust-icon">✓</span>“Data Not Collected” Label</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Screenshots -->
+    <section class="block" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Inside Pinpal</span>
+          <h2>A Living U.S. Travel Scrapbook in Your Pocket</h2>
+          <p>Color states, frame trip photos inside state borders, ink National Park stamps, and export crisp share cards in seconds.</p>
+        </div>
+
+        <div class="screens-grid">
+          <figure class="screen-card">
+            <img src="assets/screen_photo_map.jpg" alt="Pinpal Photo Map showing U.S. states filled with travel photos and National Park pins" width="540" height="1171" loading="lazy" />
+            <figcaption>
+              <strong>U.S. Photo Map &amp; Parks Layer</strong>
+              <span>50 states, D.C., 5 territories &amp; 64 park pins</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/screen_parks_journal.jpg" alt="Pinpal National Parks journal with dated ink stamps, Entrance Sign photos, ratings, and notes" width="540" height="1171" loading="lazy" />
+            <figcaption>
+              <strong>64 National Parks Journal</strong>
+              <span>Vintage ink stamps, Entrance Signs &amp; notes</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/screen_share_studio.jpg" alt="Pinpal Share Studio print editions and Year in Travel recap cards" width="540" height="1171" loading="lazy" />
+            <figcaption>
+              <strong>Share Studio &amp; 4K Exports</strong>
+              <span>Year in Travel, Park Walls &amp; Boarding Passes</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="block" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2>Everything U.S. Travelers Actually Want to Track</h2>
+          <p>Built from the ground up for road-trippers, National Park collectors, and anyone filling in all 50 states — without bloated social feeds.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">🗺️</div>
+            <h3>50 States, D.C. &amp; 5 Territories Photo Map</h3>
+            <p>Mark states as Visited, Lived In, or Bucket List — or switch to Photo Map mode to drag and pinch-to-zoom your own trip photo inside every state border, plus adaptive 2-letter labels and a photo pin atlas.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">🌲</div>
+            <h3>All 64 National Parks Stamps &amp; Journal</h3>
+            <p>Stamp every U.S. National Park — including Chiricahua — with dated vintage cancellation ink stamps, multi-year visits, 5-star ratings, Entrance Sign photos, and trail journals. Basic stamps are free on all 64 parks.</p>
+            <a class="feat-link" href="national-parks-checklist.html">Browse the free 64 Parks checklist →</a>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">📖</div>
+            <h3>Travel Chronicle &amp; “On This Day”</h3>
+            <p>Relive dated photos, park stamps, flights, and trips in chronological Year Chapters with searchable state albums, City Filter pills, an HD Cinematic Slideshow, and offline “On This Day” flashback alerts.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">✈️</div>
+            <h3>Flight Deck, 202 Hubs &amp; Road Trips</h3>
+            <p>Log domestic and territory flights on your Aviation Passport with animated Hub Radar route arcs, track 202 U.S. airport hubs, plan multi-stop road trip itineraries, and spin “Where Next?” Roulette for ideas.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">🏆</div>
+            <h3>Trophy Room &amp; 20 Explorer Ranks</h3>
+            <p>Track all 50 State Capitals, 50 U.S. Wonders, 50 State High Points, U.S. Land Area %, and 6 Time Zones. Earn Explorer XP across 20 ranks to unlock Gold, Obsidian, Aurora, and Platinum themes plus 208 awards.</p>
+          </article>
+
+          <article class="feat-card">
+            <div class="feat-badge" aria-hidden="true">🖼️</div>
+            <h3>Share Studio Atelier &amp; 4K Maps</h3>
+            <p>Design clean 1:1, 4:5, and 9:16 exports across 4 Print Editions (Obsidian, Cream, Nat’l Park, Blueprint) and 8 templates — including 2026 &amp; 2027 Year in Travel cards, Park Walls, Boarding Passes, and 4K Clean Maps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="block" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Simple Pricing</span>
+          <h2>Free Forever to Track. Upgrade Anytime for Unlimited Photos.</h2>
+          <p>Start tracking all 50 states and 64 National Parks free — upgrade to Explorer Pass whenever you want unlimited photo albums and pro tools.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span class="price-tag">Free Forever</span>
+            <h3>Starter Traveler</h3>
+            <div class="price-amount">$0 <small>no account required</small></div>
+            <p class="price-desc">Everything you need to track your U.S. map and National Park checklist.</p>
+            <ul class="price-list">
+              <li>All 50 U.S. states, Washington D.C. &amp; 5 territories</li>
+              <li>All 50 state capitals &amp; unlimited cities</li>
+              <li>All 64 National Park stamps (including Chiricahua)</li>
+              <li>1 Entrance Sign photo &amp; journal on up to 3 parks</li>
+              <li>1 cover photo on up to 3 U.S. states</li>
+              <li>Up to 2 flights &amp; 1 road trip itinerary (1 photo)</li>
+              <li>Travel Chronicle, Insights &amp; core Share cards</li>
+            </ul>
+          </article>
+
+          <article class="price-card featured">
+            <span class="price-tag">One-Time Purchase</span>
+            <h3>Explorer Pass Lifetime</h3>
+            <div class="price-amount">$14.99 <small>pay once, own forever</small></div>
+            <p class="price-desc">Optional upgrade for serious travelers, park collectors, and photo scrapbookers.</p>
+            <ul class="price-list">
+              <li>Unlimited Snapshot photo albums across all 50 states</li>
+              <li>Unlimited Entrance Sign &amp; trail photos on all 64 parks</li>
+              <li>Unlimited Flight Deck logs &amp; all 202 Airport Hubs</li>
+              <li>Full 50 Wonders &amp; 50 State High Points collections</li>
+              <li>Unlimited road trip itineraries &amp; trip photos</li>
+              <li>Watermark-free Park Walls &amp; 4K Clean Map exports</li>
+              <li>All 4 Share Studio Print Editions (Obsidian, Cream, Nat’l Park, Blueprint)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="block" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Common Questions</h2>
+          <p>Straight answers on pricing, privacy, offline backups, and how Pinpal compares to other travel map apps.</p>
+        </div>
+
+        <div class="faq-wrap">
+          <details class="faq-item" open>
+            <summary>Is Pinpal free to use?</summary>
+            <div class="faq-body">Yes. Pinpal is free to download and use with no account required. Tracking all 50 states, D.C., 5 territories, 50 state capitals, unlimited cities, and all 64 National Park stamps is free. If you want unlimited photo vaults, all 64 National Park journals, unlimited flights and road trips, 50 Wonders, 50 Peaks, 4K Clean Maps, and every Share Studio Print Edition, you can unlock them anytime with the optional Explorer Pass Lifetime ($14.99 one-time purchase).</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How is Pinpal different from Been, Scratch Map, or Polarsteps?</summary>
+            <div class="faq-body">Unlike general world map trackers or cloud-based social travel apps, Pinpal is built specifically for U.S. travel and National Parks. You can crop your own trip photos directly inside each state border, ink dated stamps for all 64 U.S. National Parks, log domestic flight arcs and road trips, and generate 4K print-ready recap cards — all 100% offline with zero accounts, cloud uploads, or ads.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are all 64 U.S. National Parks free to check off and stamp?</summary>
+            <div class="faq-body">Yes. You can check off and ink dated vintage passport stamps for all 64 U.S. National Parks (including Chiricahua) completely free. The free tier also includes 1 Entrance Sign photo and a full multi-year journal on up to 3 parks. Explorer Pass Lifetime unlocks unlimited Entrance Sign and trail photos plus journals across all 64 parks.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Pinpal work offline and keep my photos private?</summary>
+            <div class="faq-body">Yes. Pinpal is 100% local-first and offline-capable. There are no accounts, cloud servers, ads, or third-party tracking SDKs, and the app carries Apple's Data Not Collected privacy label. All travel logs, stamps, and trip photos stay strictly on your iPhone or iPad, and photo date and location suggestions run locally on-device.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I make a photo map of the U.S. states I have visited?</summary>
+            <div class="faq-body">Yes. Switch the map to Photo Map mode to place your favorite travel photo inside each U.S. state border with drag and pinch-to-zoom cropping. Pinpal also covers Washington D.C. and 5 U.S. territories (Puerto Rico, U.S. Virgin Islands, Guam, Northern Mariana Islands, and American Samoa), with optional 2-letter state labels and clean 1:1, 4:5, and 9:16 exports.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I back up my travel map or move it to a new iPhone?</summary>
+            <div class="faq-body">Open Backup &amp; Settings inside Pinpal to export a local backup archive directly through the iOS Files app (including full-resolution photos if you choose). You can save it to iCloud Drive, AirDrop it, or store it on a computer, then import that file on your new iPhone or iPad with no Pinpal account required.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <div class="container">
+      <section class="cta-band" aria-label="Download Pinpal">
+        <h2>Start Building Your U.S. Photo Map Today</h2>
+        <p>Free to download on iPhone and iPad. Zero accounts, zero ads, and your photos never leave your device.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+          <a class="btn-primary" href="https://apps.apple.com/app/apple-store/id6831327109?pt=129750831&amp;ct=web_seo_home&amp;mt=8">
+            Download on the App Store
+          </a>
+          <a class="btn-secondary" href="national-parks-checklist.html">
+            Open Free 64 Parks Checklist
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pinpal: US Travel Map &amp; Parks. Offline-first iOS app.</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="national-parks-checklist.html">64 Parks Checklist</a>
+        <a href="download.html">Download</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
