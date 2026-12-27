@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>Privacy Policy • Pinpal: US Travel Scrapbook</title>
-    <meta name="description" content="Privacy Policy for Pinpal: US Travel Scrapbook. Learn how our local-first architecture protects your personal travel data.">
+    <title>Privacy Policy • Pinpal: US Travel Map &amp; Parks</title>
+    <meta name="description" content="Privacy Policy for Pinpal: US Travel Map & Parks. Learn how our local-first architecture protects your personal travel data.">
+    <link rel="canonical" href="https://pinpaltravelsupport.github.io/pinpal-support/privacy.html" />
+    <meta name="apple-itunes-app" content="app-id=6831327109" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -32,10 +34,20 @@
             max-width: 680px;
             margin: 0 auto;
         }
+        .top-back {
+            display: inline-block;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-bottom: 10px;
+        }
+        .top-back:hover {
+            color: var(--accent);
+        }
         .header {
             text-align: center;
             margin-bottom: 32px;
-            padding-top: 20px;
+            padding-top: 8px;
         }
         .brand-badge {
             display: inline-flex;
@@ -100,24 +112,25 @@
 </head>
 <body>
     <div class="container">
+        <a href="index.html" class="top-back">&larr; Back to Pinpal Home</a>
         <header class="header">
             <div class="brand-badge">📍 Pinpal Privacy Center</div>
             <h1>Privacy Policy</h1>
-            <p class="effective-date">Last Updated: November 2026</p>
+            <p class="effective-date">Last Updated: December 2026</p>
         </header>
 
         <section class="card">
             <h2>1. Our Privacy Commitment</h2>
-            <p>At <strong>Pinpal: US Travel Scrapbook</strong> ("Pinpal", "we", "us"), we believe that your travel history, personal photos, and bucket-list memories belong exclusively to you. Pinpal is architected as a <strong>100% Local-First</strong> application, engineered so that your personal photo albums and travel records reside directly on your personal device with zero account registration, zero advertising trackers, and zero data harvesting.</p>
+            <p>At <strong>Pinpal: US Travel Map &amp; Parks</strong> ("Pinpal", "we", "us"), we believe that your travel history, personal photos, and bucket-list memories belong exclusively to you. Pinpal is architected as a <strong>100% Local-First</strong> application, engineered so that your personal photo albums and travel records reside directly on your personal device with zero account registration, zero advertising trackers, and zero data harvesting.</p>
         </section>
 
         <section class="card">
             <h2>2. Information We Do Not Collect</h2>
-            <p><strong>Personal Photos &amp; Travel Scrapbook Memories:</strong> When you add photos or travel memories to a state album or trip itinerary, they are compressed and stored locally on your device using client-side IndexedDB storage. Your personal photo files are never uploaded to external servers, analyzed by AI vision models, or shared with third parties.</p>
+            <p><strong>Personal Photos &amp; Travel Memory Vaults:</strong> When you add photos or travel memories to a state album, National Park Entrance Sign &amp; trail photo journal, trip itinerary, or your chronological <strong>Travel Chronicle</strong> and <strong>Cinematic Slideshow</strong>, they are compressed and indexed 100% locally on your device using client-side IndexedDB storage. Your personal photo files are never uploaded to external servers, analyzed by AI vision models, or shared with third parties.</p>
             <p><strong>Zero Biometric Information Collection (BIPA Compliance):</strong> Pinpal does not collect, capture, store, or process biometric identifiers or biometric information (as defined under the Illinois Biometric Information Privacy Act, 740 ILCS 14/, the Texas Capture or Use of Biometric Identifier Act, or similar state laws), nor does it extract facial geometry. We perform zero automated facial recognition or facial landmark detection on your travel photos.</p>
-            <p><strong>Zero GPS Tracking &amp; 100% On-Device Photo EXIF Suggestions:</strong> Pinpal does not request, access, or track your device's real-time or background GPS location. When you voluntarily select a photo to attach to your scrapbook, Pinpal may inspect the photo's embedded EXIF capture date and GPS tags strictly in local memory on your device (before compression strips EXIF metadata) to offer optional 1-tap date and nearby U.S. landmark suggestions using bundled offline coordinates. Photo metadata never leaves your device, requires zero iOS location permissions, and is never transmitted to any server.</p>
+            <p><strong>Zero GPS Tracking &amp; 100% On-Device Photo EXIF Suggestions:</strong> Pinpal does not request, access, or track your device's real-time or background GPS location. When you voluntarily select a photo to attach to your map or journal, Pinpal may inspect the photo's embedded EXIF capture date and GPS tags strictly in local memory on your device (before compression strips EXIF metadata) to offer optional 1-tap date and nearby U.S. landmark suggestions using bundled offline coordinates. Photo metadata never leaves your device, requires zero iOS location permissions, and is never transmitted to any server.</p>
             <p><strong>Aviation &amp; Road Trip Data:</strong> Flights and road trip itineraries entered into your personal logbook are stored strictly on your device to calculate miles and render schematic map paths.</p>
-            <p><strong>100% On-Device Local Notifications:</strong> Optional upcoming trip reminders and "On This Day" memory throwbacks are scheduled exclusively on your device using Apple's local notification framework (<code>UNUserNotificationCenter</code>). Pinpal operates zero remote push notification servers, does not collect Apple Push Notification service (APNs) device tokens, and never transmits your trip dates or notification schedules off your device.</p>
+            <p><strong>100% On-Device Local Notifications:</strong> Optional upcoming trip reminders and "On This Day" photo throwbacks, dated National Park stamps, and park photo flashbacks are scheduled exclusively on your device using Apple's local notification framework (<code>UNUserNotificationCenter</code>). Pinpal operates zero remote push notification servers, does not collect Apple Push Notification service (APNs) device tokens, and never transmits your trip dates or notification schedules off your device.</p>
         </section>
 
         <section class="card">
@@ -127,7 +140,7 @@
 
         <section class="card">
             <h2>4. In-App Purchases (Apple StoreKit)</h2>
-            <p>The optional Explorer Pass Lifetime upgrade is processed directly through Apple's App Store via StoreKit 2. Pinpal never collects, handles, or stores your credit card details, bank account information, or billing address. All billing and transaction records are governed by Apple's Privacy Policy.</p>
+            <p>Optional Explorer Pass in-app purchases (including Explorer Pass Lifetime) are processed directly through Apple's App Store via StoreKit 2. Pinpal never collects, handles, or stores your credit card details, bank account information, or billing address. All billing and transaction records are governed by Apple's Privacy Policy.</p>
         </section>
 
         <section class="card">
@@ -157,8 +170,10 @@
         </section>
 
         <footer class="footer">
-            <p>&copy; 2026 Pinpal. All rights reserved.</p>
+            <p>&copy; 2026&ndash;2027 Pinpal. All rights reserved.</p>
             <p style="margin-top:6px;">
+                <a href="index.html">Home</a> &bull;
+                <a href="national-parks-checklist.html">64 Parks Checklist</a> &bull;
                 <a href="terms.html">Terms of Use (EULA)</a> &bull;
                 <a href="support.html">Customer Support &amp; FAQ</a>
             </p>
